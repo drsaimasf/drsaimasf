@@ -1,16 +1,27 @@
 ## Hi there 👋
+# Saima Furqan
 
-<!--
-**drsaimasf/drsaimasf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Healthcare Data Analyst | MSc Health Data Science | MPH
 
-Here are some ideas to get you started:
+I specialize in healthcare analytics, machine learning, and public health data analysis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- Python (Pandas, NumPy, Scikit-learn)
+- Machine Learning
+- SPSS and R
+- Healthcare Data Analysis
+- Predictive Modeling
+
+## Projects
+- Breast Cancer Risk Prediction (Machine Learning)
+- Hospital Readmission Prediction
+- Healthcare Data Analysis
+
+## Career Goal
+Seeking Healthcare Data Analyst role in Dubai healthcare sector.
+
+## Contact
+Dubai, UAE
+Email: drsaima.sf@gmail.com
+
+
